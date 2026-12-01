@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:ripple_user/examples/cart_counter/cart_counter_screen.dart';
 import 'package:ripple_user/examples/favorite_heart/favorite_heart_screen.dart';
 
+import 'examples/profile_select/profile_select_screen.dart';
+
 /// The first screen. Later it will list one entry per ripple feature.
 /// For now it is empty, because we add the examples one piece at a time.
 class HomeScreen extends StatelessWidget {
@@ -34,6 +36,17 @@ class HomeScreen extends StatelessWidget {
                 Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (_) => const FavoriteHeartScreen(),
+                  ),
+                );
+              },
+            ),
+            ListTile(
+              title: const Text('Profile card'),
+              subtitle: const Text('Observer.select'),
+              onTap: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => const ProfileSelectScreen(),
                   ),
                 );
               },

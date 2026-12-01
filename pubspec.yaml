@@ -10,7 +10,6 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  material_ui: ^1.0.0
   # ripple is a private package, so it comes straight from git.
   ripple:
     git:
