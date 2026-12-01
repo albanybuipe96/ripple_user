@@ -39,7 +39,7 @@ Tick each one when it has its own example.
 - [x] `Observer`
 - [ ] `ReadSignal`
 - [x] `Observer.select`
-- [ ] `ObserverAll`
+- [x] `ObserverAll`
 - [ ] `ObserverLayout`
 - [x] `toggle()`
 - [ ] `increment()`, `decrement()`
