@@ -23,7 +23,7 @@ class _WaterGoalScreenState extends State<WaterGoalScreen> {
     // Runs every time glassesOfWater changes. It draws nothing.
     // It only shows the snack bar when the goal is reached exactly.
     _goalEffect = Effect([glassesOfWater], () {
-      if (glassesOfWater.value == dailyGoal) {
+      if (glassesOfWater.value % dailyGoal == 0) {
         showGoalSnackBar(context);
       }
     });

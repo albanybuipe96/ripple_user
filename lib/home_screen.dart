@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:ripple_user/examples/cart_counter/cart_counter_screen.dart';
+import 'package:ripple_user/examples/cinema_tickets/cinema_tickets_screen.dart';
 import 'package:ripple_user/examples/favorite_heart/favorite_heart_screen.dart';
 import 'package:ripple_user/examples/order_total/order_total_screen.dart';
 import 'package:ripple_user/examples/profile_select/profile_select_screen.dart';
@@ -82,6 +83,17 @@ class HomeScreen extends StatelessWidget {
                 Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (_) => const WaterGoalScreen(),
+                  ),
+                );
+              },
+            ),
+            ListTile(
+              title: const Text('Cinema tickets'),
+              subtitle: const Text('Batch.run'),
+              onTap: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => const CinemaTicketsScreen(),
                   ),
                 );
               },
