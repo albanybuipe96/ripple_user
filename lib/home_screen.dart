@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:ripple_user/examples/cart_counter/cart_counter_screen.dart';
 import 'package:ripple_user/examples/favorite_heart/favorite_heart_screen.dart';
+import 'package:ripple_user/examples/order_total/order_total_screen.dart';
 
 import 'examples/profile_select/profile_select_screen.dart';
 
@@ -47,6 +48,17 @@ class HomeScreen extends StatelessWidget {
                 Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (_) => const ProfileSelectScreen(),
+                  ),
+                );
+              },
+            ),
+            ListTile(
+              title: const Text('Order total'),
+              subtitle: const Text('ObserverAll'),
+              onTap: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => const OrderTotalScreen(),
                   ),
                 );
               },

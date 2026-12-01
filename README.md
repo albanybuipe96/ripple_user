@@ -37,8 +37,8 @@ Nothing is built yet. Tick each one when it has its own example.
 **Basics**
 - [x] `Signal`
 - [x] `Observer`
-- [] `ReadSignal`
-- [ ] `Observer.select`
+- [ ] `ReadSignal`
+- [x] `Observer.select`
 - [ ] `ObserverAll`
 - [ ] `ObserverLayout`
 - [ ] `toggle()`, `increment()`, `decrement()`, `setClamped`, `cycle`, `not()`
