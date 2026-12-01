@@ -60,7 +60,10 @@ Tick each one when it has its own example.
 **Collections**
 - [x] `SignalList`
 - [x] `SignalMap`
-- [ ] `SignalSet`
+- [x] `SignalSet`
+- [x] `SignalSet.has`
+- [ ] `SignalList.at`
+- [ ] `SignalMap.at`
 
 **Async**
 - [ ] `AsyncSignal`

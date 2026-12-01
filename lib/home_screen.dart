@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:ripple_user/examples/attendance/attendance_screen.dart';
 import 'package:ripple_user/examples/bill_split/bill_split_screen.dart';
 import 'package:ripple_user/examples/cart_counter/cart_counter_screen.dart';
 import 'package:ripple_user/examples/cinema_tickets/cinema_tickets_screen.dart';
@@ -8,6 +9,7 @@ import 'package:ripple_user/examples/heat_warning/heat_warning_screen.dart';
 import 'package:ripple_user/examples/order_total/order_total_screen.dart';
 import 'package:ripple_user/examples/pizza_order/pizza_order_screen.dart';
 import 'package:ripple_user/examples/profile_select/profile_select_screen.dart';
+import 'package:ripple_user/examples/seat_picker/seat_picker_screen.dart';
 import 'package:ripple_user/examples/shopping_basket/shopping_basket_screen.dart';
 import 'package:ripple_user/examples/temperature/temperature_screen.dart';
 import 'package:ripple_user/examples/todo_list/todo_list_screen.dart';
@@ -178,6 +180,28 @@ class HomeScreen extends StatelessWidget {
                 Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (_) => const ShoppingBasketScreen(),
+                  ),
+                );
+              },
+            ),
+            ListTile(
+              title: const Text('Seat picker'),
+              subtitle: const Text('SignalSet'),
+              onTap: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => const SeatPickerScreen(),
+                  ),
+                );
+              },
+            ),
+            ListTile(
+              title: const Text('Attendance'),
+              subtitle: const Text('SignalSet.has'),
+              onTap: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => const AttendanceScreen(),
                   ),
                 );
               },
