@@ -4,6 +4,7 @@ import 'package:ripple_user/examples/favorite_heart/favorite_heart_screen.dart';
 import 'package:ripple_user/examples/order_total/order_total_screen.dart';
 import 'package:ripple_user/examples/profile_select/profile_select_screen.dart';
 import 'package:ripple_user/examples/unread_badge/unread_badge_screen.dart';
+import 'package:ripple_user/examples/water_goal/water_goal_screen.dart';
 
 /// The first screen. It lists one example per ripple feature.
 /// We add a new entry each time a piece is finished.
@@ -70,6 +71,17 @@ class HomeScreen extends StatelessWidget {
                 Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (_) => const UnreadBadgeScreen(),
+                  ),
+                );
+              },
+            ),
+            ListTile(
+              title: const Text('Water goal'),
+              subtitle: const Text('Effect'),
+              onTap: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => const WaterGoalScreen(),
                   ),
                 );
               },

@@ -50,7 +50,7 @@ Tick each one when it has its own example.
 - [ ] `signal.select`, `signal.map`
 - [ ] `combine2`, `combine3`, `combineAll`
 - [ ] `computed()`
-- [ ] `Effect`
+- [x] `Effect`
 - [ ] `Batch.run`
 - [ ] `debounced`, `throttled`
 
