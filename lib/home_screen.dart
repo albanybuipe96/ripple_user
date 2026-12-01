@@ -4,6 +4,7 @@ import 'package:ripple_user/examples/cinema_tickets/cinema_tickets_screen.dart';
 import 'package:ripple_user/examples/favorite_heart/favorite_heart_screen.dart';
 import 'package:ripple_user/examples/order_total/order_total_screen.dart';
 import 'package:ripple_user/examples/profile_select/profile_select_screen.dart';
+import 'package:ripple_user/examples/temperature/temperature_screen.dart';
 import 'package:ripple_user/examples/unread_badge/unread_badge_screen.dart';
 import 'package:ripple_user/examples/water_goal/water_goal_screen.dart';
 
@@ -94,6 +95,17 @@ class HomeScreen extends StatelessWidget {
                 Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (_) => const CinemaTicketsScreen(),
+                  ),
+                );
+              },
+            ),
+            ListTile(
+              title: const Text('Temperature'),
+              subtitle: const Text('signal.map'),
+              onTap: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => const TemperatureScreen(),
                   ),
                 );
               },
