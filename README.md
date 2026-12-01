@@ -58,7 +58,7 @@ Tick each one when it has its own example.
 - [ ] `debounced`, `throttled`
 
 **Collections**
-- [ ] `SignalList`
+- [x] `SignalList`
 - [ ] `SignalMap`
 - [ ] `SignalSet`
 
