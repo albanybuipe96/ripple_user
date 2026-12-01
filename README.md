@@ -35,8 +35,9 @@ flutter run
 Nothing is built yet. Tick each one when it has its own example.
 
 **Basics**
-- [ ] `Signal`, `ReadSignal`
-- [ ] `Observer`
+- [x] `Signal`
+- [x] `Observer`
+- [] `ReadSignal`
 - [ ] `Observer.select`
 - [ ] `ObserverAll`
 - [ ] `ObserverLayout`
