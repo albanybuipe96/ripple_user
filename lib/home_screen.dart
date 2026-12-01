@@ -8,6 +8,7 @@ import 'package:ripple_user/examples/heat_warning/heat_warning_screen.dart';
 import 'package:ripple_user/examples/order_total/order_total_screen.dart';
 import 'package:ripple_user/examples/pizza_order/pizza_order_screen.dart';
 import 'package:ripple_user/examples/profile_select/profile_select_screen.dart';
+import 'package:ripple_user/examples/shopping_basket/shopping_basket_screen.dart';
 import 'package:ripple_user/examples/temperature/temperature_screen.dart';
 import 'package:ripple_user/examples/todo_list/todo_list_screen.dart';
 import 'package:ripple_user/examples/unread_badge/unread_badge_screen.dart';
@@ -166,6 +167,17 @@ class HomeScreen extends StatelessWidget {
                 Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (_) => const TodoListScreen(),
+                  ),
+                );
+              },
+            ),
+            ListTile(
+              title: const Text('Shopping basket'),
+              subtitle: const Text('SignalMap'),
+              onTap: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => const ShoppingBasketScreen(),
                   ),
                 );
               },

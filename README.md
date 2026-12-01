@@ -59,7 +59,7 @@ Tick each one when it has its own example.
 
 **Collections**
 - [x] `SignalList`
-- [ ] `SignalMap`
+- [x] `SignalMap`
 - [ ] `SignalSet`
 
 **Async**
