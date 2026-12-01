@@ -12,7 +12,6 @@ class FollowerCountText extends StatelessWidget {
       signal: userProfile,
       select: (profile) => profile.followerCount,
       builder: (context, count, _) {
-        debugPrint('count built');
         return Text('Follower count: $count');
       },
     );

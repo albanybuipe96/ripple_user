@@ -32,7 +32,7 @@ flutter run
 
 ## Ripple features to cover
 
-Nothing is built yet. Tick each one when it has its own example.
+Tick each one when it has its own example.
 
 **Basics**
 - [x] `Signal`
@@ -41,7 +41,9 @@ Nothing is built yet. Tick each one when it has its own example.
 - [x] `Observer.select`
 - [ ] `ObserverAll`
 - [ ] `ObserverLayout`
-- [ ] `toggle()`, `increment()`, `decrement()`, `setClamped`, `cycle`, `not()`
+- [x] `toggle()`
+- [ ] `increment()`, `decrement()`
+- [ ] `setClamped`, `cycle`, `not()`
 
 **Derived values and side effects**
 - [ ] `signal.select`, `signal.map`

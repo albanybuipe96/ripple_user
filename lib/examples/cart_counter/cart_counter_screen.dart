@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:ripple_user/examples/cart_counter/add_item_button.dart';
-import 'package:ripple_user/examples/cart_counter/cart_item_count.dart';
+import 'package:ripple_user/examples/cart_counter/cart_item_count_text.dart';
 import 'package:ripple_user/examples/cart_counter/remove_item_button.dart';
 
 class CartCounterScreen extends StatelessWidget {
@@ -8,7 +8,6 @@ class CartCounterScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    debugPrint('screen built');
     return Scaffold(
       appBar: AppBar(
         title: const Text('Shopping Cart'),
