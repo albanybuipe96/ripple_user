@@ -1,5 +1,6 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 import 'package:ripple_user/examples/cart_counter/cart_counter_screen.dart';
+import 'package:ripple_user/examples/favorite_heart/favorite_heart_screen.dart';
 
 /// The first screen. Later it will list one entry per ripple feature.
 /// For now it is empty, because we add the examples one piece at a time.
@@ -25,7 +26,18 @@ class HomeScreen extends StatelessWidget {
                   ),
                 );
               },
-            )
+            ),
+            ListTile(
+              title: const Text('Favorite heart'),
+              subtitle: const Text('Signal<bool> and toggle'),
+              onTap: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => const FavoriteHeartScreen(),
+                  ),
+                );
+              },
+            ),
           ],
         ),
       ),

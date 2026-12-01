@@ -8,7 +8,11 @@ class RemoveItemButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return IconButton(
-      onPressed: () => cartItemCount.value = cartItemCount.value - 1,
+      onPressed: () {
+        if (cartItemCount.value > 0) {
+          cartItemCount.value = cartItemCount.value - 1;
+        }
+      },
       icon: const Icon(Icons.remove),
     );
   }

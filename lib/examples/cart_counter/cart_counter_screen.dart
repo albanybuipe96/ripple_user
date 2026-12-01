@@ -9,12 +9,13 @@ class CartCounterScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     debugPrint('screen built');
-    return MaterialApp(
-      home: Scaffold(
-        appBar: AppBar(
-          title: const Text('Shopping Cart'),
-        ),
-        body: const Column(
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Shopping Cart'),
+      ),
+      body: const Center(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.center,
           children: [
             CartItemCountText(),
             Row(
