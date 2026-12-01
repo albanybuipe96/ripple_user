@@ -1,3 +1,4 @@
 import 'package:ripple/ripple.dart';
 
-final celsius = Signal(0);
+/// The temperature in degrees Celsius.
+final celsius = Signal<int>(0);

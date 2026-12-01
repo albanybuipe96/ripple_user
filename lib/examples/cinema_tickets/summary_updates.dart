@@ -1,3 +1,4 @@
 import 'package:ripple/ripple.dart';
 
-final summaryUpdates = Signal(0);
+/// How many times the effect noticed a ticket change.
+final summaryUpdates = Signal<int>(0);

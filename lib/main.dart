@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
-
-import 'app.dart';
+import 'package:ripple_user/app.dart';
 
 /// The place where the app starts.
 void main() {

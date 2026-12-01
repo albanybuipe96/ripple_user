@@ -2,8 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:ripple_user/examples/temperature/celsius_text.dart';
 import 'package:ripple_user/examples/temperature/colder_button.dart';
 import 'package:ripple_user/examples/temperature/fahrenheit_text.dart';
-import 'package:ripple_user/examples/temperature/warmer_button.dart'
-    show WarmerButton;
+import 'package:ripple_user/examples/temperature/warmer_button.dart';
 
 class TemperatureScreen extends StatelessWidget {
   const TemperatureScreen({super.key});
@@ -14,14 +13,16 @@ class TemperatureScreen extends StatelessWidget {
       appBar: AppBar(
         title: const Text('Temperature'),
       ),
-      body: const Column(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          CelsiusText(),
-          FahrenheitText(),
-          WarmerButton(),
-          ColderButton(),
-        ],
+      body: const Center(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            CelsiusText(),
+            FahrenheitText(),
+            WarmerButton(),
+            ColderButton(),
+          ],
+        ),
       ),
     );
   }

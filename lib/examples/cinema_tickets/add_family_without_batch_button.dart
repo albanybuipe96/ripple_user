@@ -3,6 +3,8 @@ import 'package:ripple/ripple.dart';
 import 'package:ripple_user/examples/cinema_tickets/adult_tickets.dart';
 import 'package:ripple_user/examples/cinema_tickets/child_tickets.dart';
 
+/// Adds 1 adult and 2 children as two separate changes,
+/// so everything watching hears about each change.
 class AddFamilyWithoutBatchButton extends StatelessWidget {
   const AddFamilyWithoutBatchButton({super.key});
 

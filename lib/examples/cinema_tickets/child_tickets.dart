@@ -1,3 +1,4 @@
 import 'package:ripple/ripple.dart';
 
-final childTickets = Signal(0);
+/// How many child tickets are chosen.
+final childTickets = Signal<int>(0);

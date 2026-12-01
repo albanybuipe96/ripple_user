@@ -1,8 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:ripple_user/examples/order_total/more_items_button.dart';
 import 'package:ripple_user/examples/order_total/order_total_text.dart';
-import 'package:ripple_user/examples/order_total/raise_price_button.dart'
-    show RaisePriceButton;
+import 'package:ripple_user/examples/order_total/raise_price_button.dart';
 
 class OrderTotalScreen extends StatelessWidget {
   const OrderTotalScreen({super.key});

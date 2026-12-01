@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
-
-import 'home_screen.dart';
+import 'package:ripple_user/home_screen.dart';
 
 /// The root of the app. It sets the title and theme, and shows the home screen.
 class RippleUserApp extends StatelessWidget {

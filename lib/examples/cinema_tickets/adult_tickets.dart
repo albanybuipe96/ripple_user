@@ -1,4 +1,4 @@
-
 import 'package:ripple/ripple.dart';
 
-final adultTickets = Signal(0);
+/// How many adult tickets are chosen.
+final adultTickets = Signal<int>(0);
