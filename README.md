@@ -37,21 +37,24 @@ Tick each one when it has its own example.
 **Basics**
 - [x] `Signal`
 - [x] `Observer`
-- [ ] `ReadSignal`
+- [x] `ReadSignal`
 - [x] `Observer.select`
 - [x] `ObserverAll`
 - [x] `ObserverLayout`
 - [x] `toggle()`
 - [x] `increment()`
-- [ ] `decrement()`
+- [x] `decrement()`
 - [ ] `setClamped`, `cycle`, `not()`
 
 **Derived values and side effects**
-- [ ] `signal.select`, `signal.map`
-- [ ] `combine2`, `combine3`, `combineAll`
+- [x] `signal.select`
+- [x] `signal.map`
+- [x] `combine2`
+- [ ] `combine3`
+- [ ] `combineAll`
 - [ ] `computed()`
 - [x] `Effect`
-- [ ] `Batch.run`
+- [x] `Batch.run`
 - [ ] `debounced`, `throttled`
 
 **Collections**
