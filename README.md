@@ -1,0 +1,83 @@
+# ripple_user
+
+A small app that uses every feature of [ripple](https://github.com/albanybuipe96/ripple),
+one simple, everyday example at a time.
+
+The goal is to learn ripple by reading real code with clear names and comments,
+so each example should make sense to a programmer who is new to Flutter, not
+only new to ripple.
+
+## Two rules
+
+1. **No smart or clever code.** Every line should be simple and easy to follow.
+2. **One piece, one implementation.** Each widget, signal, effect, field and so
+   on gets its own implementation (its own class or file), so it can be read on
+   its own.
+
+Examples use common, everyday ideas (a counter, a shopping list, a login form),
+and we build them one at a time: first we brainstorm, then we build.
+
+## Run it
+
+This repo holds the Dart code. The Android and iOS folders are not included yet,
+so make them once:
+
+```sh
+flutter create . --platforms=android,ios
+flutter pub get
+flutter run
+```
+
+`flutter create .` keeps the existing `lib/` and `pubspec.yaml`.
+
+## Ripple features to cover
+
+Nothing is built yet. Tick each one when it has its own example.
+
+**Basics**
+- [ ] `Signal`, `ReadSignal`
+- [ ] `Observer`
+- [ ] `Observer.select`
+- [ ] `ObserverAll`
+- [ ] `ObserverLayout`
+- [ ] `toggle()`, `increment()`, `decrement()`, `setClamped`, `cycle`, `not()`
+
+**Derived values and side effects**
+- [ ] `signal.select`, `signal.map`
+- [ ] `combine2`, `combine3`, `combineAll`
+- [ ] `computed()`
+- [ ] `Effect`
+- [ ] `Batch.run`
+- [ ] `debounced`, `throttled`
+
+**Collections**
+- [ ] `SignalList`
+- [ ] `SignalMap`
+- [ ] `SignalSet`
+
+**Async**
+- [ ] `AsyncSignal`
+- [ ] `AsyncSignal.fromStream`
+- [ ] `AsyncSignal.watching`
+- [ ] `Observer.async`
+- [ ] `AsyncAction`
+
+**Local state and ViewModels**
+- [ ] `Local`
+- [ ] `Local.shared`
+- [ ] `OwnsSignals`
+- [ ] `ViewModel`
+- [ ] `ViewModelScope`
+
+**Forms, text and undo**
+- [ ] `Field`, `Validators`
+- [ ] `FieldGroup`
+- [ ] `TextSignal`
+- [ ] `HistorySignal`
+- [ ] `CountdownSignal`
+
+**Storage, animation and other**
+- [ ] `Store`, `PersistedSignal`, `Codecs`
+- [ ] `animated` and `AnimationSignal`
+- [ ] `ListenableSignal`
+- [ ] `Ripple.observer` (`ConsoleObserver`, `ColorObserver`)

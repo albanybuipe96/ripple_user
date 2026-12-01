@@ -1,0 +1,26 @@
+name: ripple_user
+description: A small app that uses every feature of the ripple package, one simple everyday example at a time.
+publish_to: none
+version: 0.0.1
+
+environment:
+  sdk: ^3.5.0
+  flutter: ">=3.47.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.0.0
+  # ripple is a private package, so it comes straight from git.
+  ripple:
+    git:
+      url: https://github.com/albanybuipe96/ripple.git
+      ref: dev
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
