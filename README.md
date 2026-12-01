@@ -40,9 +40,10 @@ Tick each one when it has its own example.
 - [ ] `ReadSignal`
 - [x] `Observer.select`
 - [x] `ObserverAll`
-- [ ] `ObserverLayout`
+- [x] `ObserverLayout`
 - [x] `toggle()`
-- [ ] `increment()`, `decrement()`
+- [x] `increment()`
+- [ ] `decrement()`
 - [ ] `setClamped`, `cycle`, `not()`
 
 **Derived values and side effects**
