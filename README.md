@@ -50,8 +50,8 @@ Tick each one when it has its own example.
 - [x] `signal.select`
 - [x] `signal.map`
 - [x] `combine2`
-- [ ] `combine3`
-- [ ] `combineAll`
+- [x] `combine3`
+- [x] `combineAll`
 - [ ] `computed()`
 - [x] `Effect`
 - [x] `Batch.run`
