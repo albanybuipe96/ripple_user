@@ -10,7 +10,6 @@ class FavoriteLabel extends StatelessWidget {
     return Observer(
       signal: isFavorite,
       builder: (context, favorite, _) {
-        debugPrint('label built: $favorite');
         return favorite
             ? const Text('Saved to favorites')
             : const Text('Not saved');

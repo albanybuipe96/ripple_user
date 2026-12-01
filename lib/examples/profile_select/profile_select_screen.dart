@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:ripple_user/examples/profile_select/follower_count_text.dart';
 import 'package:ripple_user/examples/profile_select/gain_follower_button.dart';
 import 'package:ripple_user/examples/profile_select/profile_name_text.dart';
-import 'package:ripple_user/examples/profile_select/rename_button.dart' show RenameButton;
+import 'package:ripple_user/examples/profile_select/rename_button.dart';
 
 class ProfileSelectScreen extends StatelessWidget {
   const ProfileSelectScreen({super.key});

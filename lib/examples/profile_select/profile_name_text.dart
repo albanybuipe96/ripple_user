@@ -12,7 +12,6 @@ class ProfileNameText extends StatelessWidget {
       signal: userProfile,
       select: (profile) => profile.name,
       builder: (context, name, _) {
-        debugPrint('name built');
         return Text('User name: $name');
       },
     );

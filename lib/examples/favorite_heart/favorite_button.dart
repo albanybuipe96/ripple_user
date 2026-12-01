@@ -10,7 +10,6 @@ class FavoriteButton extends StatelessWidget {
     return Observer<bool>(
       signal: isFavorite,
       builder: (context, favorite, _) {
-        debugPrint('button built: $favorite');
         return IconButton(
           onPressed: isFavorite.toggle,
           icon: favorite
