@@ -3,6 +3,7 @@ import 'package:ripple_user/examples/attendance/attendance_screen.dart';
 import 'package:ripple_user/examples/bill_split/bill_split_screen.dart';
 import 'package:ripple_user/examples/cart_counter/cart_counter_screen.dart';
 import 'package:ripple_user/examples/cinema_tickets/cinema_tickets_screen.dart';
+import 'package:ripple_user/examples/dish_ratings/dish_ratings_screen.dart';
 import 'package:ripple_user/examples/exam_scores/exam_scores_screen.dart';
 import 'package:ripple_user/examples/favorite_heart/favorite_heart_screen.dart';
 import 'package:ripple_user/examples/heat_warning/heat_warning_screen.dart';
@@ -202,6 +203,17 @@ class HomeScreen extends StatelessWidget {
                 Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (_) => const AttendanceScreen(),
+                  ),
+                );
+              },
+            ),
+            ListTile(
+              title: const Text('Dish ratings'),
+              subtitle: const Text('SignalList.at'),
+              onTap: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => const DishRatingsScreen(),
                   ),
                 );
               },
