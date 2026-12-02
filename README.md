@@ -63,7 +63,7 @@ Tick each one when it has its own example.
 - [x] `SignalSet`
 - [x] `SignalSet.has`
 - [x] `SignalList.at`
-- [ ] `SignalMap.at`
+- [x] `SignalMap.at`
 
 **Async**
 - [ ] `AsyncSignal`

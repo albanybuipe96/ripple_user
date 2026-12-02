@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:ripple_user/examples/attendance/attendance_screen.dart';
 import 'package:ripple_user/examples/bill_split/bill_split_screen.dart';
 import 'package:ripple_user/examples/cart_counter/cart_counter_screen.dart';
+import 'package:ripple_user/examples/chat_unread/chat_unread_screen.dart';
 import 'package:ripple_user/examples/cinema_tickets/cinema_tickets_screen.dart';
 import 'package:ripple_user/examples/dish_ratings/dish_ratings_screen.dart';
 import 'package:ripple_user/examples/exam_scores/exam_scores_screen.dart';
@@ -214,6 +215,17 @@ class HomeScreen extends StatelessWidget {
                 Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (_) => const DishRatingsScreen(),
+                  ),
+                );
+              },
+            ),
+            ListTile(
+              title: const Text('Chat unread'),
+              subtitle: const Text('SignalMap.at'),
+              onTap: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => const ChatUnreadScreen(),
                   ),
                 );
               },
