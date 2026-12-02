@@ -52,7 +52,7 @@ Tick each one when it has its own example.
 - [x] `combine2`
 - [x] `combine3`
 - [x] `combineAll`
-- [ ] `computed()`
+- [x] `computed()`
 - [x] `Effect`
 - [x] `Batch.run`
 - [ ] `debounced`, `throttled`
