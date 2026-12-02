@@ -9,6 +9,7 @@ import 'package:ripple_user/examples/dish_ratings/dish_ratings_screen.dart';
 import 'package:ripple_user/examples/exam_scores/exam_scores_screen.dart';
 import 'package:ripple_user/examples/favorite_heart/favorite_heart_screen.dart';
 import 'package:ripple_user/examples/heat_warning/heat_warning_screen.dart';
+import 'package:ripple_user/examples/joke_of_the_day/joke_of_the_day_screen.dart';
 import 'package:ripple_user/examples/order_total/order_total_screen.dart';
 import 'package:ripple_user/examples/pizza_order/pizza_order_screen.dart';
 import 'package:ripple_user/examples/profile_select/profile_select_screen.dart';
@@ -238,6 +239,17 @@ class HomeScreen extends StatelessWidget {
                 Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (_) => const CartTotalScreen(),
+                  ),
+                );
+              },
+            ),
+            ListTile(
+              title: const Text('Joke of the day'),
+              subtitle: const Text('AsyncSignal'),
+              onTap: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => const JokeOfTheDayScreen(),
                   ),
                 );
               },

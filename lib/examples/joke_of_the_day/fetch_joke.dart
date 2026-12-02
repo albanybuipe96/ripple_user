@@ -1,4 +1,3 @@
-/// Three jokes to choose from. Write your own clean ones.
 /// Seventeen jokes to choose from.
 const jokes = [
   'Why did the scarecrow win an award? Because he was outstanding in his field.',

@@ -66,10 +66,10 @@ Tick each one when it has its own example.
 - [x] `SignalMap.at`
 
 **Async**
-- [ ] `AsyncSignal`
+- [x] `AsyncSignal`
 - [ ] `AsyncSignal.fromStream`
 - [ ] `AsyncSignal.watching`
-- [ ] `Observer.async`
+- [x] `Observer.async`
 - [ ] `AsyncAction`
 
 **Local state and ViewModels**
