@@ -15,6 +15,7 @@ import 'package:ripple_user/examples/pizza_order/pizza_order_screen.dart';
 import 'package:ripple_user/examples/profile_select/profile_select_screen.dart';
 import 'package:ripple_user/examples/seat_picker/seat_picker_screen.dart';
 import 'package:ripple_user/examples/shopping_basket/shopping_basket_screen.dart';
+import 'package:ripple_user/examples/story_pages/story_pages_screen.dart';
 import 'package:ripple_user/examples/temperature/temperature_screen.dart';
 import 'package:ripple_user/examples/todo_list/todo_list_screen.dart';
 import 'package:ripple_user/examples/unread_badge/unread_badge_screen.dart';
@@ -184,6 +185,17 @@ class HomeScreen extends StatelessWidget {
                 Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (_) => const ShoppingBasketScreen(),
+                  ),
+                );
+              },
+            ),
+            ListTile(
+              title: const Text('Story pages'),
+              subtitle: const Text('AsyncSignal.watching'),
+              onTap: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => const StoryPagesScreen(),
                   ),
                 );
               },
