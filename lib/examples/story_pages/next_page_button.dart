@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:ripple/ripple.dart';
 import 'package:ripple_user/examples/story_pages/page_number.dart';
 
 /// Goes to the next page. The stories load again by themselves.
