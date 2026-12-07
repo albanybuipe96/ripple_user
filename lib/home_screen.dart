@@ -10,6 +10,7 @@ import 'package:ripple_user/examples/exam_scores/exam_scores_screen.dart';
 import 'package:ripple_user/examples/favorite_heart/favorite_heart_screen.dart';
 import 'package:ripple_user/examples/heat_warning/heat_warning_screen.dart';
 import 'package:ripple_user/examples/joke_of_the_day/joke_of_the_day_screen.dart';
+import 'package:ripple_user/examples/name_greeting/name_greeting_screen.dart';
 import 'package:ripple_user/examples/order_total/order_total_screen.dart';
 import 'package:ripple_user/examples/pizza_order/pizza_order_screen.dart';
 import 'package:ripple_user/examples/profile_select/profile_select_screen.dart';
@@ -262,6 +263,17 @@ class HomeScreen extends StatelessWidget {
                 Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (_) => const JokeOfTheDayScreen(),
+                  ),
+                );
+              },
+            ),
+            ListTile(
+              title: const Text('Name greeting/TextSignal'),
+              subtitle: const Text('TextSignal'),
+              onTap: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => const NameGreetingScreen(),
                   ),
                 );
               },

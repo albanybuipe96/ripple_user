@@ -82,7 +82,7 @@ Tick each one when it has its own example.
 **Forms, text and undo**
 - [ ] `Field`, `Validators`
 - [ ] `FieldGroup`
-- [ ] `TextSignal`
+- [X] `TextSignal`
 - [ ] `HistorySignal`
 - [ ] `CountdownSignal`
 
