@@ -9,6 +9,7 @@ import 'package:ripple_user/examples/cinema_tickets/cinema_tickets_screen.dart';
 import 'package:ripple_user/examples/contact_search/contact_search_screen.dart';
 import 'package:ripple_user/examples/dish_ratings/dish_ratings_screen.dart';
 import 'package:ripple_user/examples/door_lock/door_lock_screen.dart';
+import 'package:ripple_user/examples/email_signup/email_signup_screen.dart';
 import 'package:ripple_user/examples/exam_scores/exam_scores_screen.dart';
 import 'package:ripple_user/examples/favorite_heart/favorite_heart_screen.dart';
 import 'package:ripple_user/examples/heat_warning/heat_warning_screen.dart';
@@ -346,6 +347,17 @@ class HomeScreen extends StatelessWidget {
                 Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (_) => const BrightnessScreen(),
+                  ),
+                );
+              },
+            ),
+            ListTile(
+              title: const Text('Email signup'),
+              subtitle: const Text('Field and Validators'),
+              onTap: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => const EmailSignupScreen(),
                   ),
                 );
               },
