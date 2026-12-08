@@ -1,7 +1,9 @@
 import 'package:ripple/ripple.dart';
 import 'package:ripple_user/examples/email_signup/email_text.dart';
 
-final email = Field(
+/// The email field: its value is [emailText], and its checks run in order.
+/// An empty box says "Required", and text like `ana@` says it is not an email.
+final email = Field<String>(
   emailText,
   validator: Validators.compose(
     [

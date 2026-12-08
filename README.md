@@ -83,7 +83,8 @@ Tick each one when it has its own example.
 - [ ] `ViewModelScope`
 
 **Forms, text and undo**
-- [ ] `Field`, `Validators`
+- [x] `Field`
+- [x] `Validators`
 - [ ] `FieldGroup`
 - [x] `TextSignal`
 - [ ] `HistorySignal`

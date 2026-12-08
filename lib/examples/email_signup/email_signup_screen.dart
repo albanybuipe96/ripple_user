@@ -26,7 +26,6 @@ class EmailSignupScreen extends StatelessWidget {
               children: [
                 ResetButton(),
                 SizedBox(width: 8),
-                SizedBox(width: 8),
                 SignupButton(),
               ],
             ),
