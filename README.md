@@ -87,7 +87,7 @@ Tick each one when it has its own example.
 - [x] `Validators`
 - [x] `FieldGroup`
 - [x] `TextSignal`
-- [ ] `HistorySignal`
+- [x] `HistorySignal`
 - [ ] `CountdownSignal`
 
 **Storage, animation and other**
