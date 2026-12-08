@@ -13,6 +13,7 @@ import 'package:ripple_user/examples/favorite_heart/favorite_heart_screen.dart';
 import 'package:ripple_user/examples/heat_warning/heat_warning_screen.dart';
 import 'package:ripple_user/examples/joke_of_the_day/joke_of_the_day_screen.dart';
 import 'package:ripple_user/examples/name_greeting/name_greeting_screen.dart';
+import 'package:ripple_user/examples/note_autosave/note_autosave_screen.dart';
 import 'package:ripple_user/examples/order_total/order_total_screen.dart';
 import 'package:ripple_user/examples/pizza_order/pizza_order_screen.dart';
 import 'package:ripple_user/examples/profile_select/profile_select_screen.dart';
@@ -322,6 +323,17 @@ class HomeScreen extends StatelessWidget {
                 Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (_) => const DoorLockScreen(),
+                  ),
+                );
+              },
+            ),
+            ListTile(
+              title: const Text('Note autosave'),
+              subtitle: const Text('debounced'),
+              onTap: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => const NoteAutosaveScreen(),
                   ),
                 );
               },

@@ -57,7 +57,8 @@ Tick each one when it has its own example.
 - [x] `computed()`
 - [x] `Effect`
 - [x] `Batch.run`
-- [ ] `debounced`, `throttled`
+- [x] `debounced`
+- [ ] `throttled`
 
 **Collections**
 - [x] `SignalList`
