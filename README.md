@@ -58,7 +58,7 @@ Tick each one when it has its own example.
 - [x] `Effect`
 - [x] `Batch.run`
 - [x] `debounced`
-- [ ] `throttled`
+- [x] `throttled`
 
 **Collections**
 - [x] `SignalList`
