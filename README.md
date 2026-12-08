@@ -73,7 +73,7 @@ Tick each one when it has its own example.
 - [ ] `AsyncSignal.fromStream`
 - [x] `AsyncSignal.watching`
 - [x] `Observer.async`
-- [ ] `AsyncAction`
+- [x] `AsyncAction`
 
 **Local state and ViewModels**
 - [ ] `Local`
