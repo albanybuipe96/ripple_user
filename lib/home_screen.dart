@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:ripple_user/examples/account_signup/account_signup_screen.dart';
 import 'package:ripple_user/examples/attendance/attendance_screen.dart';
 import 'package:ripple_user/examples/bill_split/bill_split_screen.dart';
 import 'package:ripple_user/examples/brightness_slider/brightness_screen.dart';
@@ -358,6 +359,17 @@ class HomeScreen extends StatelessWidget {
                 Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (_) => const EmailSignupScreen(),
+                  ),
+                );
+              },
+            ),
+            ListTile(
+              title: const Text('Account signup'),
+              subtitle: const Text('FieldGroup'),
+              onTap: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => const AccountSignupScreen(),
                   ),
                 );
               },

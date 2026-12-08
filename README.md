@@ -85,7 +85,7 @@ Tick each one when it has its own example.
 **Forms, text and undo**
 - [x] `Field`
 - [x] `Validators`
-- [ ] `FieldGroup`
+- [x] `FieldGroup`
 - [x] `TextSignal`
 - [ ] `HistorySignal`
 - [ ] `CountdownSignal`
