@@ -46,7 +46,7 @@ Tick each one when it has its own example.
 - [x] `decrement()`
 - [x] `setClamped`
 - [x] `cycle`
-- [ ] `not()`
+- [x] `not()`
 
 **Derived values and side effects**
 - [x] `signal.select`
