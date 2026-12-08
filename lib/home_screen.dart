@@ -5,6 +5,7 @@ import 'package:ripple_user/examples/cart_counter/cart_counter_screen.dart';
 import 'package:ripple_user/examples/cart_total/cart_total_screen.dart';
 import 'package:ripple_user/examples/chat_unread/chat_unread_screen.dart';
 import 'package:ripple_user/examples/cinema_tickets/cinema_tickets_screen.dart';
+import 'package:ripple_user/examples/contact_search/contact_search_screen.dart';
 import 'package:ripple_user/examples/dish_ratings/dish_ratings_screen.dart';
 import 'package:ripple_user/examples/exam_scores/exam_scores_screen.dart';
 import 'package:ripple_user/examples/favorite_heart/favorite_heart_screen.dart';
@@ -274,6 +275,17 @@ class HomeScreen extends StatelessWidget {
                 Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (_) => const NameGreetingScreen(),
+                  ),
+                );
+              },
+            ),
+            ListTile(
+              title: const Text('Contacts search'),
+              subtitle: const Text('AsyncSignal.watching + debounce'),
+              onTap: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => const ContactSearchScreen(),
                   ),
                 );
               },
