@@ -11,7 +11,6 @@ class SearchingBar extends StatelessWidget {
       signal: contacts,
       builder: (context, state, child) {
         if (state.isLoading) {
-          print('Loading...');
           return const LinearProgressIndicator();
         } else {
           return const SizedBox(height: 4);

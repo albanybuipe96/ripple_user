@@ -19,7 +19,7 @@ class ContactSearchScreen extends StatelessWidget {
             child: SearchField(),
           ),
           SearchingBar(),
-          Expanded(child: ContactList())
+          Expanded(child: ContactList()),
         ],
       ),
     );

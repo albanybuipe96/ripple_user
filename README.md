@@ -44,7 +44,9 @@ Tick each one when it has its own example.
 - [x] `toggle()`
 - [x] `increment()`
 - [x] `decrement()`
-- [ ] `setClamped`, `cycle`, `not()`
+- [x] `setClamped`
+- [ ] `cycle`
+- [ ] `not()`
 
 **Derived values and side effects**
 - [x] `signal.select`
@@ -82,7 +84,7 @@ Tick each one when it has its own example.
 **Forms, text and undo**
 - [ ] `Field`, `Validators`
 - [ ] `FieldGroup`
-- [X] `TextSignal`
+- [x] `TextSignal`
 - [ ] `HistorySignal`
 - [ ] `CountdownSignal`
 

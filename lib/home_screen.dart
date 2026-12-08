@@ -21,6 +21,7 @@ import 'package:ripple_user/examples/story_pages/story_pages_screen.dart';
 import 'package:ripple_user/examples/temperature/temperature_screen.dart';
 import 'package:ripple_user/examples/todo_list/todo_list_screen.dart';
 import 'package:ripple_user/examples/unread_badge/unread_badge_screen.dart';
+import 'package:ripple_user/examples/volume_control/volume_control_screen.dart';
 import 'package:ripple_user/examples/water_goal/water_goal_screen.dart';
 
 /// The first screen. It lists one example per ripple feature.
@@ -269,7 +270,7 @@ class HomeScreen extends StatelessWidget {
               },
             ),
             ListTile(
-              title: const Text('Name greeting/TextSignal'),
+              title: const Text('Name greeting'),
               subtitle: const Text('TextSignal'),
               onTap: () {
                 Navigator.of(context).push(
@@ -280,12 +281,23 @@ class HomeScreen extends StatelessWidget {
               },
             ),
             ListTile(
-              title: const Text('Contacts search'),
+              title: const Text('Contact search'),
               subtitle: const Text('AsyncSignal.watching + debounce'),
               onTap: () {
                 Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (_) => const ContactSearchScreen(),
+                  ),
+                );
+              },
+            ),
+            ListTile(
+              title: const Text('Volume control'),
+              subtitle: const Text('setClamped'),
+              onTap: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => const VolumeControlScreen(),
                   ),
                 );
               },

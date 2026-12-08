@@ -17,7 +17,8 @@ const contactNames = [
 ];
 
 Future<List<String>> searchContacts(String query) async {
-  Future.delayed(const Duration(seconds: 3));
+  // await makes the function really wait. Without it, there is no delay.
+  await Future.delayed(const Duration(seconds: 1));
 
   final search = query.trim().toLowerCase();
 

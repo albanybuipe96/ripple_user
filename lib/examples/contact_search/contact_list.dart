@@ -23,10 +23,10 @@ class ContactList extends StatelessWidget {
         );
       },
       loading: (context) {
-        return const CircularProgressIndicator();
+        return const Center(child: CircularProgressIndicator());
       },
-      error: (context, error, strack) {
-        return Text('$error');
+      error: (context, error, stackTrace) {
+        return Center(child: Text('$error'));
       },
     );
   }
