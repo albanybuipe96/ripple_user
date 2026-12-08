@@ -20,6 +20,7 @@ import 'package:ripple_user/examples/shopping_basket/shopping_basket_screen.dart
 import 'package:ripple_user/examples/story_pages/story_pages_screen.dart';
 import 'package:ripple_user/examples/temperature/temperature_screen.dart';
 import 'package:ripple_user/examples/todo_list/todo_list_screen.dart';
+import 'package:ripple_user/examples/traffic_light/traffic_light_screen.dart';
 import 'package:ripple_user/examples/unread_badge/unread_badge_screen.dart';
 import 'package:ripple_user/examples/volume_control/volume_control_screen.dart';
 import 'package:ripple_user/examples/water_goal/water_goal_screen.dart';
@@ -298,6 +299,17 @@ class HomeScreen extends StatelessWidget {
                 Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (_) => const VolumeControlScreen(),
+                  ),
+                );
+              },
+            ),
+            ListTile(
+              title: const Text('Traffic light'),
+              subtitle: const Text('cycle'),
+              onTap: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => const TrafficLightScreen(),
                   ),
                 );
               },

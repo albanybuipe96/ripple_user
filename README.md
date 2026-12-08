@@ -45,7 +45,7 @@ Tick each one when it has its own example.
 - [x] `increment()`
 - [x] `decrement()`
 - [x] `setClamped`
-- [ ] `cycle`
+- [x] `cycle`
 - [ ] `not()`
 
 **Derived values and side effects**
