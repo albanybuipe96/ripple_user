@@ -88,7 +88,7 @@ Tick each one when it has its own example.
 - [x] `FieldGroup`
 - [x] `TextSignal`
 - [x] `HistorySignal`
-- [ ] `CountdownSignal`
+- [x] `CountdownSignal`
 
 **Storage, animation and other**
 - [ ] `Store`, `PersistedSignal`, `Codecs`

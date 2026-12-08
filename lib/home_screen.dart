@@ -11,6 +11,7 @@ import 'package:ripple_user/examples/color_picker/color_picker_screen.dart';
 import 'package:ripple_user/examples/contact_search/contact_search_screen.dart';
 import 'package:ripple_user/examples/dish_ratings/dish_ratings_screen.dart';
 import 'package:ripple_user/examples/door_lock/door_lock_screen.dart';
+import 'package:ripple_user/examples/egg_timer/egg_timer_screen.dart';
 import 'package:ripple_user/examples/email_signup/email_signup_screen.dart';
 import 'package:ripple_user/examples/exam_scores/exam_scores_screen.dart';
 import 'package:ripple_user/examples/favorite_heart/favorite_heart_screen.dart';
@@ -382,6 +383,17 @@ class HomeScreen extends StatelessWidget {
                 Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (_) => const ColorPickerScreen(),
+                  ),
+                );
+              },
+            ),
+            ListTile(
+              title: const Text('Egg timer'),
+              subtitle: const Text('CountdownSignal'),
+              onTap: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => const EggTimerScreen(),
                   ),
                 );
               },
