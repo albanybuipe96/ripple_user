@@ -70,7 +70,7 @@ Tick each one when it has its own example.
 
 **Async**
 - [x] `AsyncSignal`
-- [ ] `AsyncSignal.fromStream`
+- [x] `AsyncSignal.fromStream`
 - [x] `AsyncSignal.watching`
 - [x] `Observer.async`
 - [x] `AsyncAction`

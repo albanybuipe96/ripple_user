@@ -9,6 +9,7 @@ import 'package:ripple_user/examples/chat_unread/chat_unread_screen.dart';
 import 'package:ripple_user/examples/cinema_tickets/cinema_tickets_screen.dart';
 import 'package:ripple_user/examples/color_picker/color_picker_screen.dart';
 import 'package:ripple_user/examples/contact_search/contact_search_screen.dart';
+import 'package:ripple_user/examples/digital_clock/digital_clock_screen.dart';
 import 'package:ripple_user/examples/dish_ratings/dish_ratings_screen.dart';
 import 'package:ripple_user/examples/door_lock/door_lock_screen.dart';
 import 'package:ripple_user/examples/egg_timer/egg_timer_screen.dart';
@@ -406,6 +407,17 @@ class HomeScreen extends StatelessWidget {
                 Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (_) => const MessageSenderScreen(),
+                  ),
+                );
+              },
+            ),
+            ListTile(
+              title: const Text('Digital Clock'),
+              subtitle: const Text('AsyncSignal.fromStream'),
+              onTap: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => const DigitalClockScreen(),
                   ),
                 );
               },
