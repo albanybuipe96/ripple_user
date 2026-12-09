@@ -8,7 +8,7 @@ class DigitalClockScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Digital Clock'),
+        title: const Text('Digital clock'),
       ),
       body: const Center(child: ClockText()),
     );

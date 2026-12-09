@@ -412,7 +412,7 @@ class HomeScreen extends StatelessWidget {
               },
             ),
             ListTile(
-              title: const Text('Digital Clock'),
+              title: const Text('Digital clock'),
               subtitle: const Text('AsyncSignal.fromStream'),
               onTap: () {
                 Navigator.of(context).push(
