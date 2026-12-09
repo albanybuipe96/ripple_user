@@ -91,7 +91,7 @@ Tick each one when it has its own example.
 - [x] `CountdownSignal`
 
 **Storage, animation and other**
-- [ ] `Store`, `PersistedSignal`, `Codecs`
+- [x] `Store`, `PersistedSignal`, `Codecs`
 - [ ] `animated` and `AnimationSignal`
 - [ ] `ListenableSignal`
 - [ ] `Ripple.observer` (`ConsoleObserver`, `ColorObserver`)
