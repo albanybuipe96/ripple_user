@@ -10,10 +10,10 @@ class TextSizeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Text Size'),
+        title: const Text('Text size'),
       ),
       body: const Padding(
-        padding: EdgeInsetsGeometry.all(16),
+        padding: EdgeInsets.all(16),
         child: Column(
           children: [
             TextSizeSlider(),

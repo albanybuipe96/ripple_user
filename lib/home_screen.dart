@@ -424,7 +424,7 @@ class HomeScreen extends StatelessWidget {
               },
             ),
             ListTile(
-              title: const Text('Text Size'),
+              title: const Text('Text size'),
               subtitle: const Text('PersistedSignal'),
               onTap: () {
                 Navigator.of(context).push(
